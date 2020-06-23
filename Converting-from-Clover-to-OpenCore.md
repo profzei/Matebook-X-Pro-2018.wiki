@@ -1,0 +1,85 @@
+## Converting from Clover to OpenCore
+
+* Supported version: 0.5.9
+
+
+## Step 0 - Backup your Platform Info
+
+If your `ProductName` was `MacBookPro15,2` then, please, backup your **Platform** information from Clover's `SMBIOS` section:
+  - `BoardSerialNumber` info 
+  - `SerialNumber` info
+  - `SmUUID` info
+Else skip to the following step.
+
+
+## Step 1 - Cleaning the Clover Junk in macOS
+You will need to have **SIP disabled** to clean it up!
+
+* Mount your **EFI partition**
+  - its name depends on your previous installation (it should be `SYSTEM` ,like mine, or `EFI` itself...)
+  - you need to clean the emulated NVRAM file `nvram.plist` and `CLOVER` folder (backup it if you like!)
+  - you also need to clean `BOOT` folder (which loaded CLOVER) replacing then it with OpenCore's one (backup it if you like!)
+  - In `Terminal` type:
+
+```
+sudo rm -rf /Volumes/SYSTEM/nvram.plist
+sudo rm -rf /Volumes/SYSTEM/EFI/CLOVER
+sudo rm -rf /Volumes/SYSTEM/EFI/BOOT
+```
+
+or 
+```
+sudo rm -rf /Volumes/EFI/nvram.plist
+sudo rm -rf /Volumes/EFI/EFI/CLOVER
+sudo rm -rf /Volumes/EFI/EFI/BOOT
+```
+
+* Download the script [Converting_Clover_to_OpenCore.sh]() to clean Clover's references in `/etc` and `/Library` folders (if you get a `no such file or directory` warning don't mind! ...it only means that your Clover version isn't too old!) and execute it in `Terminal` typing:
+```
+./Converting_Clover_to_OpenCore.sh
+```
+
+## Step 2 - Copying OpenCore Post-Installation EFI folder
+
+* Now you need to copy OpenCore folder in **EFI partition**
+  - Download my [OC_EFI_POST.zip]() file and unzip it
+  - Copy its `OC` nad `BOOT` folders "inside" the EFI folder located in your **EFI partition** (i.e. "inside" `/Volumes/SYSTEM/EFI/` or `/Volumes/EFI/EFI/` folder)
+  - Reboot your machine!
+
+* On your initial boot of OpenCore, select `Reset NVRAM` boot option: this will wipe Clover settings and reboot (automatically) the system when finished.
+
+* Now in OpenCore Picker select your disk name.
+
+
+## Step 3 - Restoring your Platform Info (Optional)
+
+* Mount your **EFI partition**
+
+* Open `/Volumes/SYSTEM/EFI/OC/config.plist` file and in `PlatformInfo` section restore the following info:
+  - `Generic -> SystemSerialNumber` from Clover's `SerialNumber` info
+  - `Generic -> MLB` from Clover's `BoardSerialNumber` info
+  - `Generic -> SystemUUID` from Clover's `SmUUID` info
+
+If you don't have these info in your (old) Clover `config.plist`, don't mind! 
+
+* If you want setting up the SMBIOS info, you'll need [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) application using `ProductName -> MacBookPro15,2` as `SMBIOS` info.
+  - Run `GenSMBIOS`, pick option 1 for downloading `MacSerial` and then option 3 for selecting out SMBIOS
+  - At this point you can fill `PlatformInfo` section in `/Volumes/SYSTEM/EFI/OC/config.plist` file:
+    - the `Type` part gets copied to `Generic -> SystemProductName` (i.e. `MacBookPro15,2`)
+    - the `Serial` part gets copied to `Generic -> SystemSerialNumber`
+    - the `Board Serial` part gets copied to `Generic -> MLB`
+    - the `SmUUID` part gets copied to `Generic -> SystemUUID`.
+
+
+## Multiboot with Windows 10
+
+If you have a dual boot machine, then for restoring **Windows 10** boot entry in OpenCore Picker, do the following:
+  - Mount your **EFI partition**
+  - Open `/Volumes/SYSTEM/EFI/Microsoft/Boot` folder
+  - Rename `bootmgfw-orig.efi` to `bootmgfw.efi`
+  - Reboot.
+
+
+## Adding GUI to OpenCore
+
+If you want you can add a **GUI** to OpenCore using [OpenCanopy](https://dortania.github.io/OpenCore-Desktop-Guide/extras/gui.html). At the moment (23rd June 2020) it does not seem useful to invest energy in this since the graphic part is evolving very quickly: a great improvement is expected in the OpenCore release in early July!
