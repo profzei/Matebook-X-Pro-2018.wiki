@@ -42,7 +42,7 @@ sudo rm -rf /Volumes/EFI/EFI/BOOT
 ## Step 2 - Copying OpenCore Post-Installation EFI folder
 
 * Now you need to copy OpenCore folder in **EFI partition**
-  - Download my [OC_EFI_POST.zip]() file and unzip it
+  - Download my [OC_EFI_POST.zip](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/OC_EFI_POST.zip) file and unzip it
   - Copy its `OC` nad `BOOT` folders "inside" the EFI folder located in your **EFI partition** (i.e. "inside" `/Volumes/SYSTEM/EFI/` or `/Volumes/EFI/EFI/` folder)
   - Reboot your machine!
 
