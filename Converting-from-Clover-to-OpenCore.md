@@ -34,7 +34,7 @@ sudo rm -rf /Volumes/EFI/EFI/CLOVER
 sudo rm -rf /Volumes/EFI/EFI/BOOT
 ```
 
-* Download the script [Converting_Clover_to_OpenCore.sh]() to clean Clover's references in `/etc` and `/Library` folders (if you get a `no such file or directory` warning don't mind! ...it only means that your Clover version isn't too old!) and execute it in `Terminal` typing:
+* Download the script [Converting_Clover_to_OpenCore.sh](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Converting_Clover_to_OpenCore.sh) to clean Clover's references in `/etc` and `/Library` folders (if you get a `no such file or directory` warning don't mind! ...it only means that your Clover version isn't too old!) and execute it in `Terminal` typing:
 ```
 ./Converting_Clover_to_OpenCore.sh
 ```
