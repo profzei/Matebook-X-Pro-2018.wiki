@@ -83,3 +83,39 @@ If you have a dual boot machine, then for restoring **Windows 10** boot entry in
 ## Adding GUI to OpenCore
 
 If you want you can add a **GUI** to OpenCore using [OpenCanopy](https://dortania.github.io/OpenCore-Desktop-Guide/extras/gui.html). At the moment (23rd June 2020) it does not seem useful to invest energy in this since the graphic part is evolving very quickly: a great improvement is expected in the OpenCore release in early July!
+
+
+## How to dual boot macOS (with OpenCore) and Windows 10
+
+The aim is to get macOS and Windows 10 installed on your system on the same ssd, but without messing macOS or Windows 10 in the process.
+
+
+### Dualbooting with Windows: BIOS approach
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/refind01.jpg" alt="BIOS bootloader">
+
+The steps are the following:
+* after pressing the power button, press the `Fn12` key for accessing to `BIOS Boot Option Menu`
+* if you followed my previous configuration, you will see (fig. above) a similar screen where you can choose between `OpenCore` or the usual `Windows Boot Manager` options
+	* if you choose `OpenCore` option, then `OpenCore Boot Picker` shows up where you need to select the index related to your macOS partition
+	* [optional] if you want macOS as **default option** (probably it is Windows...) you need to press `ctrl + number` where `number` indicates the index for macOS
+	* [optional] if you want to change **default timeout** for `OpenCore Boot Picker` then modify in `config.plist` the setting for `Misc -> Boot -> Timeout`
+	* otherwise, if you choose `Windows Boot Manager`, then Windows 10 will boot
+* at every boot, you need to press the `Fn12` key
+
+### Dualbooting with Windows: rEFInd bootloader
+
+The steps are the following:
+* in `OpenCore Boot Picker` you need to press `ctrl + number` (where `number` is the index for macOS option) to get macOS as **default option**
+* boot macOS system and then mount your system's **EFI partition**
+* open `/Volumes/SYSTEM/EFI/Microsoft/Boot` folder and rename `bootmgfw.efi` to `bootmgfw-orig.efi`
+* download [MatebookXPro-OC-rEFInd-v1.0.0.zip](https://github.com/profzei/Matebook-X-Pro-2018/releases) and unzip it somewhere
+* replace old `/Volumes/SYSTEM/EFI/OC` and `/Volumes/SYSTEM/EFI/BOOT` folders with new ones obtained by unzipping [MatebookXPro-OC-rEFInd-v1.0.0.zip](https://github.com/profzei/Matebook-X-Pro-2018/releases) file
+	* don't modify in `config.plist` this setting: `Misc -> Security -> BootProtect -> None` otherwise `OpenCore Boot Picker` will show up at every boot
+	* my setting for `OpenCore Boot Picker` timeout is 1 sec: if you want to change it, you need to modify in `config.plist` the value for `Misc -> Boot -> Timeout`
+* reboot the system
+* press the `Fn12` key and select `EFI Hard Drive` boot option
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/refind02.jpg" alt="BIOS bootloader">
+
+* now **rEFInd bootloader** will load: from now on, it will appear at every boot without having to press the `Fn12` key anymore!
