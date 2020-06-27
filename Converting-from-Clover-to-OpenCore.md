@@ -119,3 +119,9 @@ The steps are the following:
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/refind02.jpg" alt="BIOS bootloader">
 
 * now **rEFInd bootloader** will load: from now on, it will appear at every boot without having to press the `Fn12` key anymore!
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/refind04.jpg" alt="rEFInd bootloader">
+
+In Windows 10, if you launch `dxdiag` app, you can see something like the following image to check the absence of mess!
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/refind03.png" alt="Windows 10 dxdiag">
