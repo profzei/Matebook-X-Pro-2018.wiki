@@ -125,3 +125,68 @@ The steps are the following:
 In Windows 10, if you launch `dxdiag` app, you can see something like the following image to check the absence of mess!
 
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/refind03.png" alt="Windows 10 dxdiag">
+
+
+## Further info: how to set up rEFInd from scratch
+
+To get started you need [rEFInd files](http://sourceforge.net/projects/refind/files/0.12.0/refind-bin-0.12.0.zip/download)
+* Mount your system's **EFI partition**
+* Move OpenCore's `BOOTx64.efi` to `/Volumes/SYSTEM/EFI/OC/`
+* Move `refind_x64.efi` to `/Volumes/SYSTEM/EFI/BOOT/`
+* Rename `refind_x64.efi` to `BOOTx64.efi`
+* Add the folders `drivers_x64` and `tools_x64` to `/Volumes/SYSTEM/EFI/BOOT/`
+* Grab `refind.conf-sample` and add it to `/Volumes/SYSTEM/EFI/BOOT/`
+* Rename `refind.conf-sample` to `refind.conf`
+
+Once done, you should get something like this:
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/refind05.png" alt="rEFInd setting up">
+
+Now that **rEFInd** is installed, you need to add a theme and edit its configuration file `refind.conf`:
+* Create a folder `theme` in `/Volumes/SYSTEM/EFI/BOOT/`
+* Download [rEFInd black theme](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/rEFInd_black_theme.zip) zip file and uncompress it in `/Volumes/SYSTEM/EFI/BOOT/theme`
+* Next open `refind.conf` up in a text editor and scroll to the bottom of the file where you'll find some example bootloader setups (you can analyse the various options...): here is an example of a `refind.conf` supporting OpenCore and Windows using our setup
+
+```
+menuentry "Windows 10" {
+	icon \EFI\BOOT\theme\icons\os_win.png
+	loader \EFI\Microsoft\Boot\bootmgfw-orig.efi
+}
+
+menuentry "macOS" {
+	icon \EFI\BOOT\theme\icons\os_mac.png
+	loader \EFI\OC\BOOTx64.efi
+}
+
+include theme/theme.conf
+
+scanfor manual,external
+```
+
+* As you can see, the settings for the theme are stored in `theme/theme.conf`:
+```
+#
+# rEFInd Dark Theme
+#
+
+timeout 5
+
+# Hide UI elements
+hideui hwtest,arrows,hints,editor,badges
+
+# Icons
+icons_dir theme/icons
+small_icon_size 64
+big_icon_size 256
+
+# Background
+banner theme/back.png
+banner_scale fillscreen
+
+# Selection highlighting
+selection_small theme/select_small.png
+selection_big theme/select_big.png
+
+showtools shutdown
+default_selection "macOS"
+```
