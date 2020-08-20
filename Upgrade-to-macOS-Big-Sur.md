@@ -5,30 +5,30 @@ For the installation you'll need a few things:
 * The Big Sur EFI folder from the repository
 
 ## Download the installer
-1. Download the [gibMacOs](https://github.com/corpnewt/gibMacOS) tool and open `gibMacOS.command`:  
-![](/Wiki/Images/BigSurInstallation1.png)
+1. Download the [gibMacOs](https://github.com/corpnewt/gibMacOS) tool and open `gibMacOS.command`:
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation1.png" alt="BigSurInstallation1.png">
 
 2. Hit `M` to change Max macOS and then enter `10.16` to change the catalog to the one containing the Big Sur Installer.  
-![](/Wiki/Images/BigSurInstallation2.png)
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation2.png" alt="BigSurInstallation2.png">
 
 3. Hit `C` and than choose `4` to change to the developer catalog.  
-![](/Wiki/Images/BigSurInstallation3.png)
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation3.png" alt="BigSurInstallation3.png">
 
 4. Select the number which says Big Sur and hit enter to download it.  
-![](/Wiki/Images/BigSurInstallation4.png)
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation4.png" alt="BigSurInstallation4.png">
 
 5. After it finished downloading open the `InstallAssistant.pkg` file that was downloaded. It's located in `gibMacOS/macOS Downloads/developer/XXX-XXXXX - Install macOS Beta` folder. This package will create the `Install macOS Big Sur Beta.app` in `/Applications` folder.  
 
 
 Once it's done you should find your installer located in the `/Applications` folder:  
-![](/Wiki/Images/BigSurInstallation5.png)
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation5.png" alt="BigSurInstallation5.png">
 
 ## Create the installation media
 Open Disk Utility and format your USB Drive as the following: 
 * Name: MyVolume
 * Format: macOS Journaled
 * Scheme: GUID Partition Map  
-![](/Wiki/Images/BigSurInstallation6.png)
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation6.png" alt="BigSurInstallation6.png">
 
 Once it finished formatting, open `Terminal` and type in:  
 
@@ -51,7 +51,7 @@ From now on this will be the same process as it was before. The installation wil
 As stated in [Dortania's Big Sur Guide](https://dortania.github.io/OpenCore-Install-Guide/extras/big-sur/) **if the installation stuck at Forcing CS_RUNTIME for entitlement DON'T RESTART YOUR COMPUTER it's totally normal!**: in my case I don't report a similar issue!
 
 This is a screenshot from **macOS Big Sur Beta 4** - 20 August 2020
-![](/Wiki/Images/BigSurInstallation6.png)
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation7.png" alt="BigSurInstallation7.png">
 
 ## What is Different from Catalina
 * Almost everything is the same in case of functionality.
