@@ -8,6 +8,8 @@ Home
 
 ## [[Installation]] (Work in Progress)
 
+## [[Upgrade to macOS Big Sur]]
+
 ## Advanced
 
 [[Unlock 0xE2 MSR]] (Work in Progress)
