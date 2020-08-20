@@ -35,17 +35,22 @@ sudo /Applications/Install\ macOS\ Big\ Sur\ Beta.app/Contents/Resources/createi
 ```
 This will take around 10 minutes, so sit back and relax...
 
-### Replace your EFI folder with the new one
-For the last step before booting, you should replace your EFI folder with the [new Big Sur compatible](/macOS-11.0-Big-Sur/EFI) one.
-* Mount your EFI partition
-* Create a Backup of your old EFI folder
-* Delete the old EFI folder on the partition, paste the `Big-Sur-EFI` folder and rename it to `EFI`
-* *You can edit the config.plist and fill out the SMBios section, and also feel free to use the CPUfriend kext and any other extra kexts or ACPI's that you had in your old EFI folder*  
+### Put EFI folder for installing macOS
+For the last step before booting, you should put [new Big Sur compatible](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/BigSur_OC_EFI_INSTALL.zip) EFI in EFI folder for USB-pen installation.
+* Mount your EFI partition for USB-pen
+* Place unzipped file on your EFI folder 
+* *You can edit the config.plist and fill out the SMBios section*  
 
 And now, after you done with everything, restart the computer and boot from `Install macOS Beta (external)`  
 From now on this will be the same process as it was before. The installation will take around an hour.
 
 As stated in [Dortania's Big Sur Guide](https://dortania.github.io/OpenCore-Install-Guide/extras/big-sur/) **if the installation stuck at Forcing CS_RUNTIME for entitlement DON'T RESTART YOUR COMPUTER it's totally normal!**: in my case I don't report a similar issue!
+
+### Put EFI folder for booting macOS
+After successful installation, before booting your system, you should put [new Big Sur compatible](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/BigSur_OC_EFI_POST.zip) EFI in EFI folder for your disk.
+* Mount your EFI partition
+* Place unzipped file on your EFI partition
+* *You can edit the config.plist and fill out the SMBios section* 
 
 This is a screenshot from **macOS Big Sur Beta 4** - 20 August 2020
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation7.png" alt="BigSurInstallation7.png">
