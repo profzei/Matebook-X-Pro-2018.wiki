@@ -7,18 +7,13 @@ For the installation you'll need a few things:
 ## Download the installer
 1. Download the [gibMacOs](https://github.com/corpnewt/gibMacOS) tool and open `gibMacOS.command`:
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation1.png" alt="BigSurInstallation1.png">
-
 2. Hit `M` to change Max macOS and then enter `10.16` to change the catalog to the one containing the Big Sur Installer.  
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation2.png" alt="BigSurInstallation2.png">
-
 3. Hit `C` and than choose `4` to change to the developer catalog.  
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation3.png" alt="BigSurInstallation3.png">
-
 4. Select the number which says Big Sur and hit enter to download it.  
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation4.png" alt="BigSurInstallation4.png">
-
 5. After it finished downloading open the `InstallAssistant.pkg` file that was downloaded. It's located in `gibMacOS/macOS Downloads/developer/XXX-XXXXX - Install macOS Beta` folder. This package will create the `Install macOS Big Sur Beta.app` in `/Applications` folder.  
-
 
 Once it's done you should find your installer located in the `/Applications` folder:  
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation5.png" alt="BigSurInstallation5.png">
