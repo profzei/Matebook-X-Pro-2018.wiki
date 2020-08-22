@@ -44,7 +44,7 @@ For the last step before booting, you should put [new Big Sur compatible](https:
 And now, after you done with everything, restart the computer and boot from `Install macOS Beta (external)`  
 From now on this will be the same process as it was before. The installation will take around an hour.
 
-As stated in [Dortania's Big Sur Guide](https://dortania.github.io/OpenCore-Install-Guide/extras/big-sur/) **if the installation stuck at Forcing CS_RUNTIME for entitlement DON'T RESTART YOUR COMPUTER it's totally normal!**: in my case I don't report a similar issue!
+As stated in [Dortania's Big Sur Guide](https://dortania.github.io/OpenCore-Install-Guide/extras/big-sur/) **if the installation stuck at Forcing CS_RUNTIME for entitlement DON'T RESTART YOUR COMPUTER it's totally normal!**: ~~in my case I don't report a similar issue!~~ present upgrading from Beta 4 to Beta 5
 
 ### Put EFI folder for booting macOS
 After successful installation, before booting your system, you should put [new Big Sur compatible](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/BigSur_OC_EFI_POST.zip) EFI in EFI folder for your disk.
@@ -56,10 +56,18 @@ This is a screenshot from **macOS Big Sur Beta 4** - 20 August 2020
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation7.png" alt="BigSurInstallation7.png">
 
 ## What is Different from Catalina
+
+**Beta 4 installed on 20 August 2020**
 * Almost everything is the same in case of functionality.
-* What's not working at the moment (Beta 4 installed on 20 August 2020):
-   - Battery indicator
-   - Ambient Light Sensor Device  
+* ~~What's not working at the moment~~
+   - ~~Battery indicator~~ Battery fixed
+   - ~~Ambient Light Sensor Device~~ Ambient Light Sensor fixed
+
+**Beta 5 installed on 22 August 2020**
+* "Everything" seems to be working fine!
+
+This is a screenshot from **macOS Big Sur Beta 5** - 22 August 2020
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BigSurInstallation8.png" alt="BigSurInstallation8.png">
 
 ## Credits
 OpenCore Dortania [Big Sur Guide](https://dortania.github.io/OpenCore-Install-Guide/extras/big-sur/)
