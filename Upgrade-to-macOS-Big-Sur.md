@@ -72,5 +72,8 @@ This is a screenshot from **macOS Big Sur Beta 5** - 22 August 2020
 **Beta 6 installed on 13 September 2020**
 * "Everything" seems to be working fine!
 
+**Beta 8 installed on 23 September 2020**
+* "Everything" seems to be working fine!
+
 ## Credits
 OpenCore Dortania [Big Sur Guide](https://dortania.github.io/OpenCore-Install-Guide/extras/big-sur/)
