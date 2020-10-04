@@ -14,4 +14,6 @@ Home
 
 [[Unlock 0xE2 MSR]] (Work in Progress)
 
+[[Activate Surround Sound via MIDI on internal speakers]]
+
 ## [[References]]
