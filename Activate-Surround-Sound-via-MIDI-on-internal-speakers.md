@@ -1,11 +1,45 @@
 By default macOS only uses 2 out of our MBXP 4 speakers which sound muffled and are missing a lot of the high frequencies. Enable **Surround Sound** to get a way better audio experience.
 
-1. As first step, open **Audio MIDI Setup** from Applications -> Utilities
+1. As first step, open **Audio MIDI Setup** from `Applications` -> `Utilities`
 2. Click on the "**+**" symbol on the bottom left corner
 3. Click **Create Muti-Output Device**
 4. Check **both** of the **Built-in Output** options
 5. Select the newly created device in the menu bar
 
-Note: there is no default volume control for multi-channel devices in macOS, so in order to change the volume with MBXP audio shortcuts (F5 & F6), you need to get (free & opensource) dedicated software: ...
+Note: there is no default volume control for multi-channel devices in macOS, so in order to change the volume with MBXP audio shortcuts (F5 & F6), you need to get (free & opensource) dedicated software: **Soundflower**
 
-Enjoy your music! 
+So, how to install `Soundflower` app on our MBXP? Using [**brew**](https://brew.sh)!
+
+6. Type the following in `Terminal` app:
+```
+brew cask install soundflower
+```
+7. Allow it to install a `kext` from `System Preferences` -> `Security & Privacy`
+8. Restart the computer (even if you are not prompted to do so...)
+9. Now `Soundflower` should be installed successfully; please choose `System Preferences` -> `Sound`
+10. Select the **Output** tab and select **"Soundflower (2ch)"** from the list, turn the **Output volume** up
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Soundflower01.png" alt="Soundflower01">
+
+11. In the same panel, choose the **Input** tab, again select **"Soundflower (2ch)"** and turn the **Input volume** up. Then close the `System Preferences` window.
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Soundflower02.png" alt="Soundflower02">
+
+At this point, you will no longer be able to hear what is playing on your MBXP since the sound output of the computer is being sent to the `Soundflower` app. To hear what is playing on your machine while using `Soundflower`, you need to run **SoundflowerBed** app.
+
+12. Type the following in `Terminal` app:
+```
+brew cask install soundflowerbed
+```
+13. Launch **SoundflowerBed** from `Applications` and allow its execution from `System Preferences` -> `Security & Privacy`: you will see a "flower" menu to the right of your MBXP’s menu bar
+14. Click on the "flower" menu: selecting **Multi-Output Device** will allow you to hear your MBXP’s sound again
+
+Now you have **shortcuts working** for your audio!
+
+**Note**: If you think the sound is not loud enough, in the **Output** tab of **Sound** panel, select the actual device that would play the sound, e.g., **“Internal Speakers”**, and turn the **Output** volume up. Then select back **”Soundflower (2ch)”**: 
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Soundflower03.png" alt="Soundflower03">
+
+Enjoy your music!
+
+Credit to [**@huotarih**](https://github.com/profzei/Matebook-X-Pro-2018/issues/47) and **@profzei**
