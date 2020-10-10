@@ -13,7 +13,7 @@ This program does not provide a GUI interface because it loads the MSR driver on
 ### How to install
 1. Starting from release v. 1.6.0 `VoltageShift.kext` is present in the `EFI/OC/Kexts` folder
 2. If you want to use this feature, **enable** it in your `config.plist` in `Kernel` -> `Add` section
-3. Download [voltageshift]() and put it in `Applications/Utilities` folder
+3. Download [voltageshift](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/VoltageShift/voltageshift) and put it in `Applications/Utilities` folder
 4. After reboot, you can view your current voltage offset, CPU frequency, power and temperature settings with the following command in `Terminal`:
 ```
 ./voltageshift info
@@ -22,12 +22,14 @@ This program does not provide a GUI interface because it loads the MSR driver on
 ```
 ./voltageshift offset <CPU> <GPU> <CPUcache>
 ```
-6. **My safe settings** are the following, but they may **not** work for your machine! Disclaimer: **I'm not responsible for any damage may occur to your machine! Please, do your digging work before approaching undervolt!**
+6. **My safe settings** are the following, but they may **not** work for your machine!
+
+**DISCLAIMER: I'm not responsible for any damage may occur to your machine! Please, do your digging work before approaching undervolt!**
 ```
 ./voltageshift offset -100 -50 -100
 ```
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/VoltageShift/ScreenVoltageShiftInfo.png" alt="VoltageShift info" />
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/VoltageShift/ScreenVoltageShiftInfo.png" alt="VoltageShift info" height="450"/>
 
 7. If you set it too low the system will freeze: please turn OFF completely and turn ON computer to reset back the undervolt to 0 mV
 8. After you test throughfully the settings and are comfortable with system stability, you need to automate applying these settings both during boot and after every sleep & wake-up phase
@@ -62,7 +64,7 @@ brew services start sleepwatcher
 ```
 sudo cp /usr/local/opt/sleepwatcher/de.bernhard-baehr.sleepwatcher-20compatibility-localuser.plist /Library/LaunchDaemons/
 ```
-15. Now you need to create an executable file `.wakeup` in your home (`$HOME`) directory that is executed when the machine wakes up. Download [wakeup]() script and copy it in your `$HOME` folder; then type the following in new `Terminal` app:
+15. Now you need to create an executable file `.wakeup` in your home (`$HOME`) directory that is executed when the machine wakes up. Download [wakeup](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/VoltageShift/wakeup) script and copy it in your `$HOME` folder; then type the following in new `Terminal` app:
 ```
 mv wakeup .wakeup
 chmod 755 ~/.wakeup
