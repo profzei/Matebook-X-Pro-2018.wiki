@@ -16,4 +16,6 @@ Home
 
 [[Activate Surround Sound via MIDI on internal speakers]]
 
+[[Undervolt via VoltageShift]]
+
 ## [[References]]
