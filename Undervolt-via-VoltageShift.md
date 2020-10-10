@@ -26,6 +26,7 @@ This program does not provide a GUI interface because it loads the MSR driver on
 ```
 ./voltageshift offset -100 -50 -100
 ```
+![](/Wiki/VoltageShift/ScreenVoltageShiftInfo.png)
 7. If you set it too low the system will freeze: please turn OFF completely and turn ON computer to reset back the undervolt to 0 mV
 8. After you test throughfully the settings and are comfortable with system stability, you need to automate applying these settings both during boot and after every sleep & wake-up phase
 9. For outrun on startup (boot phase) you can apply the launchd (require sudo root):
