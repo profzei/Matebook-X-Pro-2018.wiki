@@ -83,7 +83,10 @@ This is a screenshot from **macOS Big Sur Beta 5** - 22 August 2020
 **Beta 10 (20A5395g) installed on 15 October September 2020**
 * "Everything" seems to be working fine!
 
-**Beta 11.0.1 (20B5012d) installed on 28 October September 2020**
+**Beta 11.0.1 (20B5012d) installed on 28 October 2020**
+* "Everything" seems to be working fine: wip for renewed ACPI support...
+
+**Beta 11.0.1 Release Candidate (20B5022a) installed on 06 November 2020**
 * "Everything" seems to be working fine: wip for renewed ACPI support...
 
 
