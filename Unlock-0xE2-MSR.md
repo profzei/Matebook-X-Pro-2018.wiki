@@ -3,6 +3,7 @@
 
 |    Version    | |
 | :--- | :--- |
+|    v. 1.33    | [Matebook X Pro 1.33](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Bios/MateBook_X_Pro_BIOS_1.33.zip) |
 |    v. 1.30    | [Matebook X Pro 1.30](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Bios/MateBook_X_Pro_BIOS_1.30.zip) |
 |    v. 1.29    | [Matebook X Pro 1.29](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Bios/MateBook_X_Pro_BIOS_1.29.zip) |
 |    v. 1.28    | [Matebook X Pro 1.28](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Bios/MateBook_X_Pro_BIOS_1.28.zip) |
