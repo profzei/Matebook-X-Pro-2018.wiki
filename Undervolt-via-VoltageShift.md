@@ -1,7 +1,8 @@
 ### Introduction
 It is possible to use `VoltageShift` from the **EFI folder** instead of disabling **SIP**. You need to use **specific version provided** here.
 
-At the moment (i.e. 10 October 2020) `VoltageShift.kext` is compatible only with Catalina since macOS 11.0 Beta 9 appears to break all its functionality: in fact this kext should require upgrade by implementing the **DriverKit layer**; however, Big Sur and DriverKit are seen currently developing and under beta. As stated [here](https://github.com/sicreative/VoltageShift/issues/44), the program's author **sicreative** should try to upgrade this program when the Big Sur launch its stable release in October.
+~~At the moment (i.e. 10 October 2020) `VoltageShift.kext` is compatible only with Catalina since macOS 11.0 Beta 9 appears to break all its functionality: in fact this kext should require upgrade by implementing the **DriverKit layer**; however, Big Sur and DriverKit are seen currently developing and under beta. As stated [here](https://github.com/sicreative/VoltageShift/issues/44), the program's author **sicreative** should try to upgrade this program when the Big Sur launch its stable release in October.~~
+Latest releases for `VoltageShift.kext` are fully compatible with Big Sur and Catalina.
 
 ### Advantages for undervolting
 This program is a command tool that supports Haswell and above CPUs for undervoltage.
