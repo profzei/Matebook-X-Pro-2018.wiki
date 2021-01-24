@@ -42,4 +42,10 @@ Now you have **shortcuts working** for your audio!
 
 Enjoy your music!
 
+**Sidenote**
+For supporting full auto sleep mode (i.e. macOS default `hibernatemode 3`) the following additional step is needed:
+- setting in macOS menubar `Soundflower (2ch)` to `None` as default settings instead of `Multi-Output Device` (this means that you need to manually set `Multi-Output Device` when it is necessary)
+
+This additional step is needed since **Soundflower maintains an open audio channel even when no audio is playing** (for reference see [Soundflower prevents screen saver, display and comptuer sleep #179](https://github.com/feniix/soundflower/issues/179#issuecomment-581544566))
+
 Credit to [**@huotarih**](https://github.com/profzei/Matebook-X-Pro-2018/issues/47) and **@profzei**
