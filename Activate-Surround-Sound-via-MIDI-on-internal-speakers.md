@@ -43,6 +43,7 @@ Now you have **shortcuts working** for your audio!
 Enjoy your music!
 
 **Sidenote**
+
 For supporting full auto sleep mode (i.e. macOS default `hibernatemode 3`) the following additional step is needed:
 - setting in macOS menubar `Soundflower (2ch)` to `None` as default settings instead of `Multi-Output Device` (this means that you need to manually set `Multi-Output Device` when it is necessary)
 
