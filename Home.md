@@ -12,12 +12,12 @@ Home
 
 ## Advanced
 
-[[Handle EFI partition from Windows]]
-
-[[Unlock 0xE2 MSR]] (Work in Progress)
-
 [[Activate Surround Sound via MIDI on internal speakers]]
 
+[[Handle EFI partition from Windows]]
+
 [[Undervolt via VoltageShift]]
+
+[[Unlock 0xE2 MSR]] (Work in Progress)
 
 ## [[References]]
