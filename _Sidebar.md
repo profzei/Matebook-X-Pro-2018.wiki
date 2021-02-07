@@ -6,6 +6,8 @@
 
 ## Advanced
 
+[[Handle EFI partition from Windows]]
+
 [[Unlock 0xE2 MSR]]
 
 [[Activate Surround Sound via MIDI on internal speakers]]
