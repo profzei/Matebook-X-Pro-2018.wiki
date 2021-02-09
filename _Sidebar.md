@@ -10,6 +10,10 @@
 
 [[Handle EFI partition from Windows]]
 
+[[Remove unnecessary Intel(R) Bluetooth firmware files]]
+
+[[Remove unnecessary Intel(R) WiFi firmware files]]
+
 [[Undervolt via VoltageShift]]
 
 [[Unlock 0xE2 MSR]]
