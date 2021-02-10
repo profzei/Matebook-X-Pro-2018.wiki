@@ -58,7 +58,7 @@ Credit to [**@huotarih**](https://github.com/profzei/Matebook-X-Pro-2018/issues/
 
 ## SoundSource - How to
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/SoundSource01.png" alt="SoundSource01">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/SoundSource01.png" width="80%" alt="SoundSource01">
 
 - [Download](https://rogueamoeba.com/soundsource/) and install `SoundSource` app on our MBXP
 - When prompted, install `ACE` and allow its execution from `System Preferences` -> `Security & Privacy`
