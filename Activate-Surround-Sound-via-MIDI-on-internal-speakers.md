@@ -55,3 +55,12 @@ For supporting full auto sleep mode (i.e. macOS default `hibernatemode 3`) the f
 This additional step is needed since **Soundflower maintains an open audio channel even when no audio is playing** (for reference see [Soundflower prevents screen saver, display and comptuer sleep #179](https://github.com/feniix/soundflower/issues/179#issuecomment-581544566))
 
 Credit to [**@huotarih**](https://github.com/profzei/Matebook-X-Pro-2018/issues/47) and **@profzei**
+
+## Soundflower - How to
+- [Download]() and install `SoundSource` app on our MBXP
+- When prompted, install `ACE` and allow its execution from `System Preferences` -> `Security & Privacy`
+- Then select `Multi-Output Device` for `Output` and `Sound Effects` tabs in **SoundSource** `System` sub-menu 
+
+Full auto sleep mode (i.e. macOS default `hibernatemode 3`) is supported.
+
+Enjoy your music!
