@@ -16,6 +16,8 @@
 
 [[Activate Surround Sound via MIDI on internal speakers]]
 
+[[Drive Intel(R) UHD Graphics 620]]
+
 [[Drive Intel(R) WiFi network card]]
 
 [[Handle EFI partition from Windows]]
