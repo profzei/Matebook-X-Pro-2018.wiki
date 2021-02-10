@@ -191,7 +191,7 @@ sudo spctl --master-disable
 	- [tonymacx86 thread](https://www.tonymacx86.com/threads/success-working-intel-wifi-drivers-for-7265ac-on-catalina.292207/page-44): last update on 2020-05-23
 	- [Intel WiFi Kext V2](https://www.youtube.com/watch?v=kHfUjJ2RkyU)
 
-1. Download [`AppleIntelWiFi_0523.zip`](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Network/AppleIntelWiFi_0523.zip) and `[IntelKextAutoLoader.zip`](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Network/IntelKextAutoLoader.zip) files from here or from [tonymacx86 thread](https://www.tonymacx86.com/threads/success-working-intel-wifi-drivers-for-7265ac-on-catalina.292207/page-44) (last update: 2020-05-23) 
+1. Download [`AppleIntelWiFi_0523.zip`](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Network/AppleIntelWiFi_0523.zip) and [`IntelKextAutoLoader.zip`](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Network/IntelKextAutoLoader.zip) files from here or from [tonymacx86 thread](https://www.tonymacx86.com/threads/success-working-intel-wifi-drivers-for-7265ac-on-catalina.292207/page-44) (last update: 2020-05-23) 
 2. Create a folder `AppleIntelWiFi` on Desktop
 3. Unzip `AppleIntelWiFi 0523.zip` and move the `kext` file in `Desktop/AppleIntelWiFi` folder
 	- Select `AppleIntelWiFi.kext`, right-click, select option `Show Package Contents`
