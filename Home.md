@@ -16,6 +16,8 @@
 
 [[Activate Surround Sound via MIDI on internal speakers]]
 
+[[Drive Intel(R) WiFi network card]]
+
 [[Handle EFI partition from Windows]]
 
 [[Remove unnecessary Intel(R) Bluetooth firmware files]]
