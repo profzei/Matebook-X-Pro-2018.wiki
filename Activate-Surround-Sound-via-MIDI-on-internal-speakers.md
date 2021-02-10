@@ -56,8 +56,11 @@ This additional step is needed since **Soundflower maintains an open audio chann
 
 Credit to [**@huotarih**](https://github.com/profzei/Matebook-X-Pro-2018/issues/47) and **@profzei**
 
-## Soundflower - How to
-- [Download]() and install `SoundSource` app on our MBXP
+## SoundSource - How to
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/SoundSource01.png" alt="SoundSource01">
+
+- [Download](https://rogueamoeba.com/soundsource/) and install `SoundSource` app on our MBXP
 - When prompted, install `ACE` and allow its execution from `System Preferences` -> `Security & Privacy`
 - Then select `Multi-Output Device` for `Output` and `Sound Effects` tabs in **SoundSource** `System` sub-menu 
 
