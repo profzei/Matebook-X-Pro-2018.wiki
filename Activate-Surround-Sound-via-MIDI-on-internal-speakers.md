@@ -12,7 +12,7 @@ Here we analyse two options:
 - **Soundflower** (free & open source)
 - **SoundSource** (paid app)
 
-##Soundflower - How to
+## Soundflower - How to
 So, how to install `Soundflower` app on our MBXP? Using [**brew**](https://brew.sh)!
 
 6. Type the following in `Terminal` app:
