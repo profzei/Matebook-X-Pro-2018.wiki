@@ -8,6 +8,8 @@
 
 [[Activate Surround Sound via MIDI on internal speakers]]
 
+[[Add custom shortcuts to Fn hotkeys]]
+
 [[Drive Intel(R) UHD Graphics 620]]
 
 [[Drive Intel(R) WiFi network card]]
