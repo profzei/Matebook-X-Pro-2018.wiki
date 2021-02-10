@@ -1,27 +1,21 @@
 ## Notes
-* Works on Catalina 10.15.x
-* You need delete `SSDT-DRP11.aml` if it is present in `EFI/OC/ACPI/` or in `EFI/CLOVER/ACPI/patched/`
-* Support for WPA/WPA2
-
-At the moment [18 September 2020] there are two ways to drive our native **Intel Wireless Card**:
-* use **itlwm** and **HeliPort**
-* use **AirportItlwm**
-
-As mentioned in the related project documentation, **Intel Wi-Fi card cannot reach maximum speeds at the moment**: developers are putting efforts to polish drivers and add new features.
-
+1. Support for WPA/WPA2
+2. There are two ways to drive our native **Intel Wireless Card**:
+   * use **[AirportItlwm](https://github.com/OpenIntelWireless/itlwm/releases)**
+   * use **[itlwm](https://github.com/OpenIntelWireless/itlwm/releases)** and **[HeliPort](https://github.com/OpenIntelWireless/HeliPort/releases)**
 
 
 ## AirportItlwm - How to use
 This project is still in **beta phase**:
-* supports all itlwm-supported devices
+* supports all `itlwm`-supported devices
 * supports native Wi-Fi selection and switching with WPA/WPA2/Unencrypted Wi-Fi Networks
-* supports Location Services
-* Handoff and Universal Clipboard perfectly supported (See [#292 (comment)](https://github.com/OpenIntelWireless/itlwm/issues/292#issuecomment-693728787))
+* supports **Location Services**
+* **Handoff** and **Universal Clipboard** perfectly supported (See [#292 (comment)](https://github.com/OpenIntelWireless/itlwm/issues/292#issuecomment-693728787))
 
 Since it's in **beta phase**, there are **known issues and limitations**:
 * Handoff and Universal Clipboard are the only supported Continuity features.
-* Instant HotSpot from iPhone can be recognized but may likely fail to connect. **Workaround**: use itlwm.kext with HeliPort.
-* Apple Bluetooth peripherals may fail to connect. **Workaround**: use itlwm.kext with HeliPort or disable iCloud.
+* Instant HotSpot from iPhone can be recognized but may likely fail to connect. **Workaround**: use `itlwm.kext` with `HeliPort`.
+* Apple Bluetooth peripherals may fail to connect. **Workaround**: use `itlwm.kext` with `HeliPort` or disable iCloud.
 
 Bootloader Compatibility:
 * Supported: OpenCore -> `Kernel Collections with & without Apple Secure Boot`
@@ -32,7 +26,7 @@ Bootloader Compatibility:
 2. [If applicable] Remove `itlwm` and `HeliPort`
 3. Turn on `Show Wi-Fi status` in menu bar in `System Preferences` -> `Network` -> `Wi-Fi` (In MacOS 11<=* `System Preferences` -> `Dock & Menu bar` -> `Wi-Fi`)
 4. Download the latest release at the following link:
-	- [https://github.com/OpenIntelWireless/itlwm/releases](https://github.com/OpenIntelWireless/itlwm/releases)
+   - [https://github.com/OpenIntelWireless/itlwm/releases](https://github.com/OpenIntelWireless/itlwm/releases)
 5. Unzip the pack you downloaded and copy `AirportItlwm.kext` to `EFI/OC/Kexts/` folder
 6. Open `/EFI/OC/config.plist` and find the following code:
 ```
@@ -91,7 +85,7 @@ and change to:
 	...
 ```
 
-8. If the above method doesn't work, you can force loading `IO80211Family`. Open `/EFI/OC/config.plist`, find the following code:
+8. If the above method doesn't work, reverse changes on `DmgLoading` and `SecureBootModel`, then force loading `IO80211Family`. Open `/EFI/OC/config.plist`, find the following code:
 ```
 <key>Force</key>
 	<array>
@@ -135,7 +129,7 @@ Remember that `AirportItlwm.kext` is still in **beta phase**, but rapidly improv
 This project is based on:
 - `itlwm.kext`: an Intel Wifi Adapter Kernel Extension for macOS, based on the OpenBSD Project
 - `HeliPort`: a GUI-based Intel WiFi Client for `itlwm.kext`
-We will use itlwm and HeliPort to drive our Intel Wireless Card. 
+We will use `itlwm` and `HeliPort` to drive our **Intel Wireless Card**. 
 1. Download the latest releases at the following links:
 	- [https://github.com/OpenIntelWireless/itlwm/releases](https://github.com/OpenIntelWireless/itlwm/releases)
 	- [https://github.com/OpenIntelWireless/HeliPort/releases](https://github.com/OpenIntelWireless/HeliPort/releases)
