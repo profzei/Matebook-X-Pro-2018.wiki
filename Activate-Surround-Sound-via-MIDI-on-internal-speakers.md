@@ -6,8 +6,13 @@ By default macOS only uses 2 out of our MBXP 4 speakers which sound muffled and 
 4. Check **both** of the **Built-in Output** options
 5. Select the newly created device in the menu bar
 
-Note: there is no default volume control for multi-channel devices in macOS, so in order to change the volume with MBXP audio shortcuts (F5 & F6), you need to get (free & opensource) dedicated software: **Soundflower**
+Note: there is no default volume control for multi-channel devices in macOS, so in order to change the volume with MBXP audio shortcuts (F5 & F6), you need to get dedicated software.
 
+Here we analyse two options:
+- **Soundflower** (free & open source)
+- **SoundSource** (paid app)
+
+##Soundflower - How to
 So, how to install `Soundflower` app on our MBXP? Using [**brew**](https://brew.sh)!
 
 6. Type the following in `Terminal` app:
