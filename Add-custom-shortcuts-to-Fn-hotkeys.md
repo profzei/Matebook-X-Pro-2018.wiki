@@ -104,7 +104,7 @@ By default, **Automator** does not have permission to run actions. In order for 
 13. Provide your credentials so you can allow changes to **Automator**’s permissions
 14. Once you have unlocked the `Security & Privacy` settings, click on **Accessibility** from the selection box on the left side of the modal window
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle10.png" width="70%" alt="Selection of Accessibility within the Security & Privacy modal on macOS">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle10.png" width="50%" alt="Selection of Accessibility within the Security & Privacy modal on macOS">
 
 15. Next, locate the `+` sign under the selection box on the right side of the `Security & Privacy` settings modal and click it
 16. Within the **Finder** modal that opens, navigate to the **Applications** directory
@@ -130,7 +130,7 @@ By default, **Automator** does not have permission to run actions. In order for 
    - Press `F7` / `F9` key respectively for `mic-toggle` and `wifi-toggle`
 20. Test the integration: to test that it works, if you press the keyboard shortcut, you will see a cog icon in the macOS Menu Bar.
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle13.png" width="70%" alt="The cog icon represents Automator is doing work">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle13.png" width="50%" alt="The cog icon represents Automator is doing work">
 
 ## Assign a keyboard shortcut to Launchpad
 
