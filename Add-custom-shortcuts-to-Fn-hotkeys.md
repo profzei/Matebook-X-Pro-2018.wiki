@@ -17,35 +17,35 @@ This is the actual map for shortcuts:
    - Type: `Automator.app` and press `Enter`
 2. Within the **Automator** menu bar, click on `File` and select `New`
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle01.png" width="80%" alt="The Automator Menu bar when creating a New document">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle01.png" width="70%" alt="The Automator Menu bar when creating a New document">
 
 3. Select `Quick Action` by clicking on the cog icon and then click the `Choose` button to get started
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle02.png" alt="The Automator quick document modal">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle02.png" width="70%" alt="The Automator quick document modal">
 
 4. Now you should see the `Quick Action` wizard:
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle03.png" alt="A default view of the Quick Action modal inside Automator">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle03.png" width="70%" alt="A default view of the Quick Action modal inside Automator">
 
 5. In the first drop-down, select `no input`
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle04.png" alt="How the Quick Action wizard should look after selecting no input">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle04.png" width="70%" alt="How the Quick Action wizard should look after selecting no input">
 
 6. Now apply focus to the search bar inside of **Automator**. Here we will filter for the `Quick Action` we need:
    - Click in the search bar
    - Type: `Run Applescript`
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle05.png" alt="Filtering available Actions inside of Automator">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle05.png" width="70%" alt="Filtering available Actions inside of Automator">
 
 7. Once you have filtered the **Actions**, double-click on `Run AppleScript`
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle06.png" alt="The default view when you select Run AppleScript from the available Actions">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle06.png" width="70%" alt="The default view when you select Run AppleScript from the available Actions">
 
 ## Script for toggling microphone between mute and unmute
 
 8. Inside of the **AppleScript** action, delete all of the default **AppleScript**
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle07.png" alt="The Quick Action wizard after the default AppleScript has been removed from the Run AppleScript action">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle07.png" width="70%" alt="The Quick Action wizard after the default AppleScript has been removed from the Run AppleScript action">
 
 9. Copy the following **AppleScript** to your **Clipboard** and paste it into the `Run AppleScript` action within **Automator**
 ```
@@ -66,14 +66,14 @@ else
 end if
 ```
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle08.png" alt="The Run AppleScript action once it has been updated with the mic-toggle AppleScript">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle08.png" width="70%" alt="The Run AppleScript action once it has been updated with the mic-toggle AppleScript">
 
 10. Save Your **Automator** Workflow:
    - With **Automator** open, go to the **Automator** menu bar
    - Click `File` and then click `Save`
    - The Save modal will open inside **Automator**. Save the workflow as `mic-toggle` and click `Save`
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle09.png" alt="Saving the Workflow as mic-toggle">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle09.png" width="70%" alt="Saving the Workflow as mic-toggle">
 
 ## Script for toggling Wi-Fi device between on and off state
 
@@ -104,14 +104,14 @@ By default, **Automator** does not have permission to run actions. In order for 
 13. Provide your credentials so you can allow changes to **Automator**’s permissions
 14. Once you have unlocked the `Security & Privacy` settings, click on **Accessibility** from the selection box on the left side of the modal window
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle10.png" alt="Selection of Accessibility within the Security & Privacy modal on macOS">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle10.png" width="70%" alt="Selection of Accessibility within the Security & Privacy modal on macOS">
 
 15. Next, locate the `+` sign under the selection box on the right side of the `Security & Privacy` settings modal and click it
 16. Within the **Finder** modal that opens, navigate to the **Applications** directory
    - Once there, locate **Automator**.app and click it
    - Once **Automator**.app is selected, click the `Open` button
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle11.png" alt="Selecting Automator app">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle11.png" width="70%" alt="Selecting Automator app">
 
 17. Validate that **Automator** shows up under the applications you want to allow to control your computer: **Automator** now has permission to run our AppleScript. Close that modal and lets create our keyboard shortcut.
 
@@ -122,7 +122,7 @@ By default, **Automator** does not have permission to run actions. In order for 
    - In the left selection box, click `Services`
    - In the right selection box, scroll down until you find `mic-toggle` / `wifi-toggle`
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle12.png" alt="mic-toggle showing up as a Service inside of the Shortcuts section of macOS Keyboard Settings modal">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle12.png" width="70%" alt="mic-toggle showing up as a Service inside of the Shortcuts section of macOS Keyboard Settings modal">
 
 19. Add the Shortcut:
    - Click on `mic-toggle` / `wifi-toggle` service from within the keyboard settings
@@ -130,7 +130,7 @@ By default, **Automator** does not have permission to run actions. In order for 
    - Press `F7` / `F9` key respectively for `mic-toggle` and `wifi-toggle`
 20. Test the integration: to test that it works, if you press the keyboard shortcut, you will see a cog icon in the macOS Menu Bar.
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle13.png" alt="The cog icon represents Automator is doing work">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle13.png" width="70%" alt="The cog icon represents Automator is doing work">
 
 ## Assign a keyboard shortcut to Launchpad
 
@@ -140,4 +140,4 @@ Launchpad can be a powerful app launcher, but it requires that you move the curs
    - Enable the `Launchpad` shortcut clicking on `Show Launchpad`
    - Assign `F10` hotkey.
 
-That is it!
+**That is it!**
