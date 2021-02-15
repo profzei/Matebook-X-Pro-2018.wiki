@@ -97,3 +97,37 @@ do shell script ("networksetup -setairportpower " & device & " " & power)
 
 ## Granting Permissions to Automator
 
+By default, **Automator** does not have permission to run actions. In order for `mic-toggle` or `wifi-toggle` to work correctly, we need to grant **Automator** access to do so.
+
+11. Open the `Security & Privacy` Settings
+12. Within `Security & Privacy` settings, click on the lock icon located at the bottom-left of the modal window
+13. Provide your credentials so you can allow changes to **Automator**’s permissions
+14. Once you have unlocked the `Security & Privacy` settings, click on **Accessibility** from the selection box on the left side of the modal window
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle10.png" alt="Selection of Accessibility within the Security & Privacy modal on macOS">
+
+15. Next, locate the `+` sign under the selection box on the right side of the `Security & Privacy` settings modal and click it
+16. Within the **Finder** modal that opens, navigate to the **Applications** directory
+   - Once there, locate **Automator**.app and click it
+   - Once **Automator**.app is selected, click the `Open` button
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle11.png" alt="Selecting Automator app">
+
+17. Validate that **Automator** shows up under the applications you want to allow to control your computer: **Automator** now has permission to run our AppleScript. Close that modal and lets create our keyboard shortcut.
+
+## Configuring the Keyboard Shortcuts
+
+18. Open the **Keyboard Settings**
+   - Once the **Keyboard Settings** modal opens, click the `Shortcuts` button
+   - In the left selection box, click `Services`
+   - In the right selection box, scroll down until you find `mic-toggle` / `wifi-toggle`
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle12.png" alt="mic-toggle showing up as a Service inside of the Shortcuts section of macOS Keyboard Settings modal">
+
+19. Add the Shortcut:
+   - Click on `mic-toggle` / `wifi-toggle` service from within the keyboard settings
+   - Click the `Add Shortcut` button
+   - Press `F7` / `F9` key respectively for `mic-toggle` and `wifi-toggle`
+20. Test the integration: to test that it works, if you press the keyboard shortcut, you will see a cog icon in the macOS Menu Bar.
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle13.png" alt="The cog icon represents Automator is doing work">
