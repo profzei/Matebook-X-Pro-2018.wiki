@@ -141,3 +141,5 @@ Launchpad can be a powerful app launcher, but it requires that you move the curs
    - Assign `F10` hotkey.
 
 **That is it!**
+
+Credit to [**Jesse Riddle**](https://medium.com/macoclock/how-in-the-bleep-do-i-mute-my-mic-anywhere-on-macos-d2fa1185b13), [**@viktorklang**](https://gist.github.com/viktorklang/9140756) and **@profzei**
