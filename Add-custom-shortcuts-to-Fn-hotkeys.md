@@ -17,7 +17,7 @@ This is the actual map for shortcuts:
    - Type: `Automator.app` and press `Enter`
 2. Within the **Automator** menu bar, click on `File` and select `New`
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle01.png" alt="The Automator Menu bar when creating a New document">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle01.png" width="80%" alt="The Automator Menu bar when creating a New document">
 
 3. Select `Quick Action` by clicking on the cog icon and then click the `Choose` button to get started
 
