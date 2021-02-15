@@ -131,3 +131,13 @@ By default, **Automator** does not have permission to run actions. In order for 
 20. Test the integration: to test that it works, if you press the keyboard shortcut, you will see a cog icon in the macOS Menu Bar.
 
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/mic_toggle13.png" alt="The cog icon represents Automator is doing work">
+
+## Assign a keyboard shortcut to Launchpad
+
+Launchpad can be a powerful app launcher, but it requires that you move the cursor over to its icon in the **Dock** and click it to start. But you can assign a keyboard shortcut to do this.
+21. In `System Preferences` -> `Keyboard` -> `Shortcuts`
+   - Choose `Launchpad & Dock` on the left
+   - Enable the `Launchpad` shortcut clicking on `Show Launchpad`
+   - Assign `F10` hotkey.
+
+That is it!
