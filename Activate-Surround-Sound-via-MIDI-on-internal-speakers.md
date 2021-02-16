@@ -14,10 +14,24 @@ Here we analyse three options:
 - **SoundSource** (paid app)
 
 ## AggregateVolumeMenu - How to
-Its only purpose is to give you the ability to change the volume of the aggregate sound device you made. It's a minimal approach avoiding the need of installing a tool where all the sounds flows into it.
+Its only purpose is to give you the ability to change the volume of the aggregate sound device you made. It's a very minimal approach avoiding the need of installing a tool where all the sounds flows into it.
 
+How to install `AggregateVolumeMenu` app on our MBXP? Download it from [https://github.com/adaskar/AggregateVolumeMenu](https://github.com/adaskar/AggregateVolumeMenu/releases)
 
- 
+`AggregateVolumeMenu` code does:
+- Get default audio output device for each sub devices of it
+- Get or set left and right channel volume.
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/aggregatevolumemenu01.png" alt="AggregateVolumeMenu01">
+
+Here is the gif while popover app to adjust the volume of the aggregate sound device is working
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/aggregatevolumemenu02.png" alt="AggregateVolumeMenu02">
+
+The volume and mute keys (`F4`, `F5` and `F6`) works as they should.
+
+Credit to [**Gurhan Polat**](https://gurhanpolat.medium.com/change-volume-on-aggregate-sound-815fd575347a) and [**@samueljoh**](https://github.com/profzei/Matebook-X-Pro-2018/issues/146)
+
 ## Soundflower - How to
 So, how to install `Soundflower` app on our MBXP? Using [**brew**](https://brew.sh)!
 
