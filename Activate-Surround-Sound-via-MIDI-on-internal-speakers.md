@@ -8,10 +8,16 @@ By default macOS only uses 2 out of our MBXP 4 speakers which sound muffled and 
 
 Note: there is no default volume control for multi-channel devices in macOS, so in order to change the volume with MBXP audio shortcuts (F5 & F6), you need to get dedicated software.
 
-Here we analyse two options:
+Here we analyse three options:
+- **AggregateVolumeMenu** (minimal, free & open source)
 - **Soundflower** (free & open source)
 - **SoundSource** (paid app)
 
+## AggregateVolumeMenu - How to
+Its only purpose is to give you the ability to change the volume of the aggregate sound device you made. It's a minimal approach avoiding the need of installing a tool where all the sounds flows into it.
+
+
+ 
 ## Soundflower - How to
 So, how to install `Soundflower` app on our MBXP? Using [**brew**](https://brew.sh)!
 
