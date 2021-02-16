@@ -22,11 +22,11 @@ How to install `AggregateVolumeMenu` app on our MBXP? Download it from [https://
 - Get default audio output device for each sub devices of it
 - Get or set left and right channel volume.
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/aggregatevolumemenu01.png" alt="AggregateVolumeMenu01">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/aggregatevolumemenu01.gif" alt="AggregateVolumeMenu01">
 
 Here is the gif while popover app to adjust the volume of the aggregate sound device is working
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/aggregatevolumemenu02.png" alt="AggregateVolumeMenu02">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/aggregatevolumemenu02.gif" alt="AggregateVolumeMenu02">
 
 The volume and mute keys (`F4`, `F5` and `F6`) works as they should.
 
