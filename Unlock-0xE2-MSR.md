@@ -9,4 +9,6 @@
 |    v. 1.28    | [Matebook X Pro 1.28](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Bios/MateBook_X_Pro_BIOS_1.28.zip) |
 |    v. 1.26.   | [Matebook X Pro 1.26](https://github.com/profzei/Matebook-X-Pro-2018/blob/master/Wiki/Bios/MateBook_X_Pro_BIOS_1.26.zip) |
 
+**Official** [**HUAWEI repository**](https://consumer.huawei.com/en/support/driver-list/) for BIOS & Driver list
+ 
 ... Work in Progress
