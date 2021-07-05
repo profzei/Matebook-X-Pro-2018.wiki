@@ -8,14 +8,14 @@ In case you need to add an **OpenCore** entry to the **UEFI Boot menu**, please 
 
 xxx
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_02.png" width="50%" alt="BootIce02">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_02.png" width="60%" alt="BootIce02">
 
 xxx
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_03.png" width="70%" alt="BootIce03">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_03.png" width="60%" alt="BootIce03">
 
 xxx
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_04.png" width="70%" alt="BootIce04">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_04.png" width="60%" alt="BootIce04">
 
 xxx
