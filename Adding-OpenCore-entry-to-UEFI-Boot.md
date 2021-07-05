@@ -4,11 +4,11 @@ In case you need to add an **OpenCore** entry to the **UEFI Boot menu**, please 
 3. Unzip it, select the `x64` version and run it with **administrator privileges**
 4. Click the UEFI tab, and edit boot entries
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_01.png" width="60%" alt="BootIce01">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_01.png" width="50%" alt="BootIce01">
 
 xxx
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_02.png" width="70%" alt="BootIce02">
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_02.png" width="50%" alt="BootIce02">
 
 xxx
 
