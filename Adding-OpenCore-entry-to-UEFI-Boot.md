@@ -6,7 +6,7 @@ In case you need to add an **OpenCore** entry to the **UEFI Boot menu**, please 
 
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_01.png" width="50%" alt="BootIce01">
 
-5. Create new boot entry selecting `Add` in the left-side menu and point it in the new file browser to `OpenCore.efi` in the `OC` folder on the **EFI partion**
+5. Create a new boot entry selecting `Add` in the left-side menu and point it in the new file browser to `OpenCore.efi` in the `OC` folder on the **EFI partion**
 
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/Bootice_02.png" width="60%" alt="BootIce02">
 
