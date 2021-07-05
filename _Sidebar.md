@@ -6,6 +6,8 @@
 
 ## Advanced
 
+[[Adding OpenCore entry to UEFI Boot]]
+
 [[Activate Surround Sound via MIDI on internal speakers]]
 
 [[Add custom shortcuts to Fn hotkeys]]
