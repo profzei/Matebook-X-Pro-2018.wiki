@@ -1,0 +1,1 @@
+In case you need to add an **OpenCore** entry to the **UEFI Boot menu**, please follow the instructions below:
