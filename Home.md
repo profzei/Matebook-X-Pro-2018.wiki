@@ -26,6 +26,8 @@
 
 [[Handle EFI partition from Windows]]
 
+[[Keep Bluetooth devices paired on macOS and Windows]]
+
 [[Remove unnecessary Intel(R) Bluetooth firmware files]]
 
 [[Remove unnecessary Intel(R) WiFi firmware files]]
