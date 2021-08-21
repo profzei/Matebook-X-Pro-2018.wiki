@@ -1,0 +1,26 @@
+### Credits
+
+* [r/hackintosh @ u/kevinkochatt](https://www.reddit.com/r/hackintosh/comments/mtvj5m/howto_keep_bluetooth_devices_paired_across_macos/)
+* [r/hackintosh @ u/TheVoyvode](https://www.reddit.com/r/hackintosh/comments/p5ost3/macos_monterey_and_windows_bluetooth_pairing/)
+
+Dual-booters (i.e. not using `BootCamp`) know that dual-pairing between macOS and Windows is a bit annoying, as pairing with two OSes will generate two different link keys. Things seems to be different for Big Sur and Monterey.
+
+I copied here the two methods for personal backup.
+
+## Pairing for Big Sur
+
+1. In Windows, forget and re-pair your Bluetooth devices.
+2. Now reboot into macOS and pair your devices again there.
+3. Still in macOS, open [**hackintool**](https://github.com/headkaze/Hackintool/releases), navigate to its `Utilities` tab, and click the Bluetooth icon for generating a Windows Bluetooth registry file: it'll make a file called **`Bluetooth.reg`** on your `Desktop`. Finally transfer the file to your Windows partition (for example using a USB drive...).
+4. Boot back into Windows and turn off Bluetooth, get your **`Bluetooth.reg`** file, install [**PSTools - Windows Sysinternals**](https://docs.microsoft.com/en-us/sysinternals/downloads/pstools) in `Windows\system32` folder (i.e. on Windows, install by dragging everything inside the `PSTools.zip` into `Windows\system32`), and then open `CMD` prompt as admin. Now type in: 
+```
+psexec -s -i regedit
+```
+and hit enter.
+**Note**: We use `PSTools` and manually edit the registry because Windows won't let us edit these keys as just an `admin`, `PSTools` lets us edit as `System`!
+5. When `regedit` opens, navigate to: `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\BTHPORT\Parameters\Keys`.
+6. Now right click on **`Bluetooth.reg`** and click edit; notepad will open up.
+7. In **`Bluetooth.reg`** file look for the key addresses that match the ones in `regedit` under `Keys`. Click on the matching key address and inside, look for matching names between the **`Bluetooth.reg`** and in `regedit` too.
+8. For each matching name, right click on the name and modify in binary, delete everything, and type in the hex values from bluetooth.reg in. (Some guides say to reverse the order of hex but hackintool has done that already, so enter it in as is). Press OK and do this for all matching names.
+
+## Pairing for Monterey
