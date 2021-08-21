@@ -17,10 +17,15 @@ I copied here the two methods for personal backup.
 psexec -s -i regedit
 ```
 and hit enter.
+
 **Note**: We use `PSTools` and manually edit the registry because Windows won't let us edit these keys as just an `admin`, `PSTools` lets us edit as `System`!
+
 5. When `regedit` opens, navigate to: `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\BTHPORT\Parameters\Keys`.
-6. Now right click on **`Bluetooth.reg`** and click edit; notepad will open up.
+6. Now right click on **`Bluetooth.reg`** and click edit: `Notepad` will open up.
 7. In **`Bluetooth.reg`** file look for the key addresses that match the ones in `regedit` under `Keys`. Click on the matching key address and inside, look for matching names between the **`Bluetooth.reg`** and in `regedit` too.
-8. For each matching name, right click on the name and modify in binary, delete everything, and type in the hex values from bluetooth.reg in. (Some guides say to reverse the order of hex but hackintool has done that already, so enter it in as is). Press OK and do this for all matching names.
+
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BluetoothPairing01.png" alt="Bluetooth pairing devices" height="500"/>
+
+8. For each matching name, right click on the name and modify in binary, delete everything, and type in the hex values from **`Bluetooth.reg`** in. (Some guides say to reverse the order of hex but hackintool has done that already, so enter it in as is). Press OK and do this for all matching names.
 
 ## Pairing for Monterey
