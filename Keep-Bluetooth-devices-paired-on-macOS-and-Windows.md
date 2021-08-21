@@ -27,5 +27,10 @@ and hit enter.
 <img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Images/BluetoothPairing01.png" alt="Bluetooth pairing devices" height="400"/>
 
 8. For each matching name, right click on the name and modify in binary, delete everything, and type in the hex values from **`Bluetooth.reg`** in. (Some guides say to reverse the order of hex but hackintool has done that already, so enter it in as is). Press OK and do this for all matching names.
+9. That's it! Turn your Bluetooth back on and your already paired devices should start working right away in both Windows and macOS!
+
+If you have issues with **BT4LE** devices (due to how `BT4LE` devices are encrypted compared to `BT` classic devices, you will need other methods to manually transplant the keys for `BT4LE` devices), please, refer to [https://github.com/digitalbirdo/BT-LinkkeySync/issues/12](https://github.com/digitalbirdo/BT-LinkkeySync/issues/12) (credit to `u/Cubelia` for pointing it out)
+
+For genuine Apple Magic Keyboard and Mouse there shouldn't be problems when extracting the keys.
 
 ## Pairing for Monterey
