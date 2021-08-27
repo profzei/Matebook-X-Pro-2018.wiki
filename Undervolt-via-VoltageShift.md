@@ -67,6 +67,10 @@ brew install sleepwatcher
 ```
 brew services start sleepwatcher
 ```
+**Note** If you get an error message from `brew`,then we need to unwrap `brew services` and run manually the stuff (commands) behind the scene: therefore first run step #15 and then type the following:
+```
+launchctl load /Library/LaunchDaemons/de.bernhard-baehr.sleepwatcher-20compatibility-localuser.plist
+```
 15. Copy the launchd daemon configuration:
 ```
 sudo cp /usr/local/opt/sleepwatcher/de.bernhard-baehr.sleepwatcher-20compatibility-localuser.plist /Library/LaunchDaemons/
