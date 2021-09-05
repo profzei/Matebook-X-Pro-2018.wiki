@@ -24,6 +24,8 @@
 
 [[Remove unnecessary Intel(R) WiFi firmware files]]
 
+[[Toggle Wi-Fi during sleep/wake-up]]
+
 [[Undervolt via VoltageShift]]
 
 [[Unlock 0xE2 MSR]]
