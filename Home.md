@@ -28,6 +28,8 @@
 
 [[Keep Bluetooth devices paired on macOS and Windows]]
 
+[[Prevent Windows partition from automatically mounting]]
+
 [[Remove unnecessary Intel(R) Bluetooth firmware files]]
 
 [[Remove unnecessary Intel(R) WiFi firmware files]]
