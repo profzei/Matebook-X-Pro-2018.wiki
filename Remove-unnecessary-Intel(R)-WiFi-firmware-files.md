@@ -40,6 +40,9 @@ xcodebuild -project itlwm.xcodeproj -target AirportItlwm-Catalina -configuration
 ## 4. AirportItlwm Big Sur
 xcodebuild -project itlwm.xcodeproj -target AirportItlwm-Big\ Sur -configuration Release -sdk macosx
 
+## 5. AirportItlwm Monterey
+xcodebuild -project itlwm.xcodeproj -target AirportItlwm-Monterey -configuration Release -sdk macosx
+
 # Location of Kexts
 echo "You kexts are in build/Release!!"
 echo " "
