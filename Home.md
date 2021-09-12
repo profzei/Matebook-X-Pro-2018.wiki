@@ -24,6 +24,8 @@
 
 [[Drive Intel(R) WiFi network card]]
 
+[[Enable BIOS Secure Boot with OpenCore]] (Guide status: work in progress)
+
 [[Handle EFI partition from Windows]]
 
 [[Keep Bluetooth devices paired on macOS and Windows]]
