@@ -6,7 +6,7 @@ What does it mean? Apple Secure Boot is **not equivalent** to UEFI Secure Boot i
 
 ![Apple Secure Boot Model](https://dortania.github.io/OpenCore-Post-Install/assets/img/extension.e256de89.png)
 
-### Apple Secure Boot
+## Apple Secure Boot
 **Apple Secure Boot** is the technology used in Macs to verify the integrity of the operating system at boot: boot loader -> kernel -> snapshot of the system volume.
 * If this check fails, macOS won't boot.
 * Apple Secure Boot only works during the boot process: once macOS is running it no longer performs any function.
@@ -45,3 +45,7 @@ It is up to you to decide whether enabling **Full Security** or not. Atm I **rec
 For enabling **Medium Security**, please apply `steps 1 -> 4` mentioned above for **Full Security**.
 
 If you would try now to enable **UEFI/BIOS Secure Boot** in your BIOS, you could not to boot your machine because you secured OpenCore boot phase but **OpenCore is not recognized yet as a trusted OS from your BIOS**!
+
+## How to generate your own trusted keys
+
+
