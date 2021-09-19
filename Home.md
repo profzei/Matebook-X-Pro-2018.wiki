@@ -40,6 +40,6 @@
 
 [[Undervolt via VoltageShift]]
 
-[[Unlock 0xE2 MSR]] (Work in Progress)
+[[Unlock 0xE2 MSR]]
 
 ## [[References]]
