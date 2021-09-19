@@ -24,7 +24,7 @@
 
 [[Drive Intel(R) WiFi network card]]
 
-[[Enable BIOS Secure Boot with OpenCore]] (Guide status: work in progress)
+[[Enable BIOS Secure Boot with OpenCore]]
 
 [[Handle EFI partition from Windows]]
 
