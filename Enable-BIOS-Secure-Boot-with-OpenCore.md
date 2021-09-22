@@ -26,7 +26,7 @@ Apple defines 3 Secure Boot modes:
 OpenCore has a `SecureBootModel` key that adjusts the **Apple Secure Boot** mode to make it similar to Macs. 
 
 To achieve **Full Security** with OpenCore v. 0.7.2+, in `config.plist` you need to:
-1. set `Debug -> DisableWatchDog` to `true`
+1. set `Debug -> DisableWatchDog` to `false`
 2. set `NVRAM -> Add -> csr-active-config` to `<00000000>` and check if **SIP** is [properly enabled](https://developer.apple.com/documentation/security/disabling_and_enabling_system_integrity_protection) launching the command `csrutil status` in `Terminal` app
 3. set `Misc -> Security -> DmgLoading` to `Signed`
 4. set `Misc -> Security -> SecureBootModel` to 
