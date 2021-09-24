@@ -135,6 +135,7 @@ By default, **Automator** does not have permission to run actions. In order for 
 ## Assign a keyboard shortcut to Launchpad
 
 Launchpad can be a powerful app launcher, but it requires that you move the cursor over to its icon in the **Dock** and click it to start. But you can assign a keyboard shortcut to do this.
+
 21. In `System Preferences` -> `Keyboard` -> `Shortcuts`
    - Choose `Launchpad & Dock` on the left
    - Enable the `Launchpad` shortcut clicking on `Show Launchpad`
