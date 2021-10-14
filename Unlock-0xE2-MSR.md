@@ -34,7 +34,9 @@ What is CFG Lock ? Here's an extract from [Dortania's guide](https://dortania.gi
 
 * This guide will show you how to unlock `CFG` in our Matebook X Pro. 
 
-* **WARNING** : This guide will involve modifying your firmware. In case of an error, it could potentially brick your computer. Only go ahead if you understand what you're doing. We decline responsibility for any damage.
+* **WARNING** : This guide will involve **modifying your firmware**. In case of an error, it could **potentially brick your computer**. **Only go ahead if you understand what you're doing**. **We decline responsibility for any damage** (we are not responsible by any means if this happen). **You have been warned, proceed with caution**.
+
+The BIOS version used on my system is `1.28`. Even if you use the same BIOS, please follow the guide to find **your own offsets**.
 
 
 ## Check the CFG Lock address in your firmware
