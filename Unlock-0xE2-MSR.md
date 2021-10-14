@@ -59,7 +59,7 @@ The BIOS version used on my system is `1.28`. Even if you use the same BIOS, ple
 
 6. The `PE32 image section` key containing the "CFG Lock" should now be selected. This should be a subsection of a `DriverSampleDxe` key : 
 
-<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Bios/UEFITool.png" alt="UEFITool" height="200"/>
+<img src="https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/Bios/UEFITool.png" alt="UEFITool" height="170"/>
 
 7. Select `DriverSampleDxe`, right-click and `Extract as in`. Save it is as a `.bin` file (don't forget to change the extension)
 
