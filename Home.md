@@ -8,7 +8,7 @@
 
 ## [[Converting from Clover to OpenCore]]
 
-## [[Installation]] (Work in Progress)
+## [[Installing macOS]] (Work in Progress)
 
 ## [[Upgrade to macOS Big Sur]]
 
