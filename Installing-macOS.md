@@ -18,7 +18,7 @@ Here are the main steps to quickly **adapt** the content of each [**EFI release*
 
 4. [Create an installation media](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/)
 5. Download the [latest EFI folder](https://github.com/profzei/Matebook-X-Pro-2018/releases) and copy it into the `ESP` partiton i.e. `EFI` partition on your USB bootable installer
-6. Here are the changes to apply to default `config.plist` you need to make:
+6. Here are the changes to apply to default `config.plist` you need to make (i.e. it's needed to overwrite the correspondent value in the corresponding properties for all mentioned sections!):
 
 ```xml
 <key>ACPI</key>
