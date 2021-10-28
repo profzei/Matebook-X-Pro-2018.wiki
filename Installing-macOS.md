@@ -112,6 +112,16 @@ Here are the main steps to quickly **adapt** the content of each [**EFI release*
 	<false/>
         ...
 
+<key>Misc</key>
+<dict>
+    ...
+    <key>Boot</key>
+    <dict>
+        ...
+        <key>HideAuxiliary</key>
+	<false/>
+        ...
+
 <key>NVRAM</key>
 <dict>
     ...
