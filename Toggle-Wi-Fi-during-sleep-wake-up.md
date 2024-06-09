@@ -5,6 +5,7 @@ For this reason it is possible to automate this procedure using [SleepWatcher](h
 For installing SleepWatcher and its services, please, refer to step #13 and following [here](https://github.com/profzei/Matebook-X-Pro-2018/wiki/Undervolt-via-VoltageShift#how-to-install).
 
 Here are the additional steps:
+
 0. Command line to identify network service order:
 ```
 /usr/sbin/networksetup -listnetworkserviceorder
