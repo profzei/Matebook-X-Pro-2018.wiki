@@ -59,8 +59,12 @@ sudo ./voltageshift removelaunchd
 
 **A little bit knowledge of the Unix command line is required to benefit from this software.**
 
+**Note** If you get the following error message `Homebrew install fails with Error: Failed to install Homebrew Portable Ruby` then, probably, it turns out that access to the internet for `brew` is blocked without notice by a firewall in the background: simply adding a rule (or disabling the firewall for installing `brew`) did the trick!
+
 13. Type the following in `Terminal` app for install `SleepWatcher` app ([**brew**](https://brew.sh/) is required on your system):
 ```
+brew update-reset
+brew upgrade
 brew install sleepwatcher
 ```
 14. Type the following for starting its daemon: you need to grant access to `Security & Privacy` -> `Privacy` -> `Input Monitoring` section and enable (tick) `SleepWatcher` app to **monitor input**
@@ -69,11 +73,11 @@ brew services start sleepwatcher
 ```
 **Note** If you get an error message from `brew`,then we need to unwrap `brew services` and run manually the stuff (commands) behind the scene: therefore first run step #15 and then type the following:
 ```
-launchctl load /Library/LaunchDaemons/de.bernhard-baehr.sleepwatcher-20compatibility-localuser.plist
+launchctl load /Library/LaunchDaemons/homebrew.mxcl.sleepwatcher.plist
 ```
 15. Copy the launchd daemon configuration:
 ```
-sudo cp /usr/local/opt/sleepwatcher/de.bernhard-baehr.sleepwatcher-20compatibility-localuser.plist /Library/LaunchDaemons/
+sudo cp /usr/local/opt/sleepwatcher/homebrew.mxcl.sleepwatcher.plist /Library/LaunchDaemons/
 ```
 16. Now you need to create an executable file `.wakeup` in your home (`$HOME`) directory that is executed when the machine wakes up. Download [wakeup](https://github.com/profzei/Matebook-X-Pro-2018/raw/master/Wiki/VoltageShift/wakeup) script and copy it in your `$HOME` folder; then type the following in new `Terminal` app:
 ```
@@ -82,7 +86,7 @@ chmod 755 ~/.wakeup
 ```
 17. Now load the launchd daemon configuration; this starts the `SleepWatcher` daemon:
 ```
-sudo launchctl load /Library/LaunchDaemons/de.bernhard-baehr.sleepwatcher-20compatibility-localuser.plist
+sudo launchctl load /Library/LaunchDaemons/homebrew.mxcl.sleepwatcher.plist
 ```
 When you reboot the MBXP, `SleepWatcher` is started automatically via launchd.
 
